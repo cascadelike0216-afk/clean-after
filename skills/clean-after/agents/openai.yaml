@@ -1,0 +1,4 @@
+interface:
+  display_name: "뒷정리 · clean-after"
+  short_description: "작업 한 덩어리 뒤 대화·관련 자료에서 쓸 맥락만 골라 이어가기 블록과 제외 장부 작성"
+  default_prompt: "$clean-after 작업 한 덩어리가 끝났으니 대화와 관련 파일을 대조해 버릴 맥락부터 덜어내고 이어가기 블록과 제외 장부를 만들어 주세요."
